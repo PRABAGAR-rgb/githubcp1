@@ -76,8 +76,7 @@ The languages, frameworks and developer tools I use to build reliable applicatio
 </div><div align="center">
   <a href="https://github.com/PRABAGAR-rgb"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=PRABAGAR-rgb&amp;bg_color=070b09&amp;title_color=43ed67&amp;text_color=edf4f0&amp;icon_color=43ed67&amp;border_color=1c3c26&amp;border_radius=8&amp;layout=compact&amp;langs_count=5&amp;card_width=495&amp;custom_title=My%20Programming%20Languages" alt="Most-used programming languages in public repositories" width="56%"></a>
 </div><div align="center">
-  <a href="https://github.com/PRABAGAR-rgb"><img src="https://ghchart.rshah.org/43ed67/PRABAGAR-rgb" alt="GitHub contribution calendar for the past year" width="98%"></a>
-</div><!-- Card services:
+ <!-- Card services:
 https://github-stats-extended.vercel.app
 https://github.com/DenverCoder1/github-readme-streak-stats
 https://github.com/2016rshah/githubchart-api
