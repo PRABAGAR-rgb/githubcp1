@@ -10,7 +10,7 @@
 
 <p><a href="https://prabagar-portfolio-v1.vercel.app/"><img alt="Interactive Portfolio" src="https://img.shields.io/badge/Interactive%20Portfolio-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a> <a href="https://prabagar-portfolio-v1.vercel.app/resume/Prabagar-C-Resume.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a> <a href="https://github.com/PRABAGAR-rgb"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-111b15?style=flat-square&labelColor=0b130e&color=111b15&logo=github&logoColor=43ed67"></a> <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111b15?style=flat-square&labelColor=0b130e&color=111b15"></a> <a href="mailto:prabagarc.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-111b15?style=flat-square&labelColor=0b130e&color=111b15&logo=gmail&logoColor=43ed67"></a></p>
 
-<p><a href="#about-me">About</a> · <a href="#education">Education</a> · <a href="#technical-skills">Skills</a> · <a href="#internship-experience">Experience</a> · <a href="#featured-projects">Projects</a> · <a href="#achievements--certifications">Certifications</a> · <a href="#coding-profiles">Profiles</a> · <a href="#lets-connect">Contact</a></p>
+<p><a href="#about-me">About</a> · <a href="#technical-skills">Skills</a> · <a href="#coding-profiles">Profiles</a> · <a href="#lets-connect">Contact</a></p>
 
 </div>
 
@@ -34,23 +34,7 @@
 </tr>
 </table>
 
-| B.Tech IT | Projects | Java Trainee | GPA |
-|:---:|:---:|:---:|:---:|
-| 2022–2026 | 5 | 2025 | 7.10 |
-
 **Focus:** Full-stack web development · **Languages:** Tamil & English · **Location:** Kallakurichi, Tamil Nadu
-
-
----
-
-## Education
-
-
-
-<table>
-<tr><td width="65%" valign="middle"><strong>B.Tech in Information Technology</strong><br>The Kavery Engineering College<br>Salem, Tamil Nadu<br><br><b>2022–2026 · GPA 7.10</b></td><td><img src="https://prabagar-portfolio-v1.vercel.app/images/education/campus.webp" alt="Illustrative engineering campus artwork" width="320"></td></tr>
-<tr><td valign="middle"><strong>Higher Secondary Certificate</strong><br>St Joseph Academy Matric Higher Secondary School<br><br><b>2020–2022</b></td><td><img src="https://prabagar-portfolio-v1.vercel.app/images/education/study-desk.webp" alt="Illustrative schooling artwork" width="320"></td></tr>
-</table>
 
 
 ---
@@ -79,95 +63,11 @@ The languages, frameworks and developer tools I use to build reliable applicatio
 
 ---
 
-## Internship Experience
-
-
-
-<table><tr><td width="65%" valign="top"><h3>Java Trainee — LIVEWIRE India</h3><b>2025 · Internship</b><ul><li>Applied Core Java concepts including collections, exception handling, multithreading and file I/O.</li><li>Built console and database-driven applications using Java, JDBC and SQL.</li><li>Wrote and debugged reusable code.</li></ul><img alt="Core Java" src="https://img.shields.io/badge/Core%20Java-0b130e?style=flat-square&labelColor=0b130e&color=0b130e&logo=openjdk&logoColor=43ed67"> <img alt="JDBC" src="https://img.shields.io/badge/JDBC-0b130e?style=flat-square&labelColor=0b130e&color=0b130e"> <img alt="SQL" src="https://img.shields.io/badge/SQL-0b130e?style=flat-square&labelColor=0b130e&color=0b130e&logo=mysql&logoColor=43ed67"> <img alt="OOP" src="https://img.shields.io/badge/OOP-0b130e?style=flat-square&labelColor=0b130e&color=0b130e"></td><td valign="middle"><img src="https://prabagar-portfolio-v1.vercel.app/images/developer-workstation.webp" alt="Developer workstation artwork" width="320"></td></tr></table>
-
-
----
-
-## Featured Projects
-
-
-
-### Smart Recruitment & Applicant Tracking System
-
-<table><tr><td width="40%" valign="top" align="center"><a href="https://prabagar-portfolio-v1.vercel.app/#project-ats"><img src="https://prabagar-portfolio-v1.vercel.app/images/projects/smart-recruitment-ats.webp" alt="Illustrative preview of Smart Recruitment &amp; Applicant Tracking System" width="320"></a><br><sub>Illustrative preview</sub></td><td width="60%" valign="top"><p>A recruitment platform connecting job postings, candidate profiles and application tracking through secure role-based workflows. Built with a React frontend, Spring Boot APIs and MySQL.</p><ul><li>Job postings &amp; candidate profiles</li><li>Multi-role authentication &amp; authorization</li><li>Application tracking &amp; REST API integration</li></ul><p><strong>Stack:</strong> Java · Spring Boot · Spring Security · React · JWT · MySQL</p><a href="https://github.com/PRABAGAR-rgb/Smart_recruitement_system"><img alt="View Repository" src="https://img.shields.io/badge/View%20Repository-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://prabagar-portfolio-v1.vercel.app/#project-ats"><img alt="View Details" src="https://img.shields.io/badge/View%20Details-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td></tr></table>
-
-
-### SWAG Fashion | E-Commerce
-
-<table><tr><td width="40%" valign="top" align="center"><a href="https://prabagar-portfolio-v1.vercel.app/#project-swag"><img src="https://prabagar-portfolio-v1.vercel.app/images/projects/swag-fashion.webp" alt="Illustrative preview of SWAG Fashion | E-Commerce" width="320"></a><br><sub>Illustrative preview</sub></td><td width="60%" valign="top"><p>A menswear storefront with product collections, customer accounts, inventory management and order history. Connects the React frontend with Express.js APIs and MySQL.</p><ul><li>Product catalogs &amp; customer accounts</li><li>Inventory &amp; order management APIs</li><li>Checkout validation &amp; inventory updates</li></ul><p><strong>Stack:</strong> React · TypeScript · Node.js · Express.js · MySQL</p><a href="https://github.com/PRABAGAR-rgb/clothing-store"><img alt="View Repository" src="https://img.shields.io/badge/View%20Repository-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://prabagar-portfolio-v1.vercel.app/#project-swag"><img alt="View Details" src="https://img.shields.io/badge/View%20Details-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td></tr></table>
-
-
-### Arun Wholesale Mandi | Wholesale Vegetable Marketplace
-
-<table><tr><td width="40%" valign="top" align="center"><a href="https://prabagar-portfolio-v1.vercel.app/#project-mandi"><img src="https://prabagar-portfolio-v1.vercel.app/images/projects/arun-wholesale-mandi.webp" alt="Illustrative preview of Arun Wholesale Mandi | Wholesale Vegetable Marketplace" width="320"></a><br><sub>Illustrative preview</sub></td><td width="60%" valign="top"><p>A full-stack wholesale vegetable marketplace with product catalogues, inventory management, bulk pricing, order processing and delivery operations.</p><ul><li>Product catalogues, stock management, bulk pricing and order processing</li><li>Role-based access for super admins, admins, customers, suppliers and delivery partners</li><li>Delivery tracking, COD settlements, email verification and downloadable business reports</li></ul><p><strong>Stack:</strong> Java · Spring Boot · Spring Security · React · Vite · Tailwind CSS · JWT · MySQL</p><a href="https://github.com/PRABAGAR-rgb/Wholesale-Mandi"><img alt="View Repository" src="https://img.shields.io/badge/View%20Repository-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://prabagar-portfolio-v1.vercel.app/#project-mandi"><img alt="View Details" src="https://img.shields.io/badge/View%20Details-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td></tr></table>
-
-
-### Explore the World | Travel & Tourism Website
-
-<table><tr><td width="40%" valign="top" align="center"><a href="https://prabagar-portfolio-v1.vercel.app/#project-travel"><img src="https://prabagar-portfolio-v1.vercel.app/images/projects/explore-the-world.webp" alt="Illustrative preview of Explore the World | Travel &amp; Tourism Website" width="320"></a><br><sub>Illustrative preview</sub></td><td width="60%" valign="top"><p>A travel and tourism website showcasing destinations and travel-related information through a user-friendly, interactive web interface.</p><ul><li>Destination showcase</li><li>User-friendly web interface</li><li>Interactive frontend</li></ul><p><strong>Stack:</strong> HTML · CSS · JavaScript</p><a href="https://github.com/PRABAGAR-rgb/Explore-the-world"><img alt="View Repository" src="https://img.shields.io/badge/View%20Repository-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://prabagar-portfolio-v1.vercel.app/#project-travel"><img alt="View Details" src="https://img.shields.io/badge/View%20Details-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td></tr></table>
-
-
-### Movie Ticket Booking | Web Application
-
-<table><tr><td width="40%" valign="top" align="center"><a href="https://prabagar-portfolio-v1.vercel.app/#project-ticket"><img src="https://prabagar-portfolio-v1.vercel.app/images/projects/movie-ticket-booking.webp" alt="Illustrative preview of Movie Ticket Booking | Web Application" width="320"></a><br><sub>Illustrative preview</sub></td><td width="60%" valign="top"><p>A movie ticket booking interface with dedicated movie browsing and reservation sections, reusable UI components and interactive booking functionality.</p><ul><li>Movie browsing &amp; reservations</li><li>Interactive booking</li><li>Reusable UI components</li></ul><p><strong>Stack:</strong> CSS · JavaScript</p><a href="https://github.com/PRABAGAR-rgb/ticket-booking"><img alt="View Repository" src="https://img.shields.io/badge/View%20Repository-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://prabagar-portfolio-v1.vercel.app/#project-ticket"><img alt="View Details" src="https://img.shields.io/badge/View%20Details-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td></tr></table>
-
-
-
----
-
-## Achievements & Certifications
-
-
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center"><strong>Course on Java</strong><br><sub>LIVEWIRE, Salem</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/java.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Introduction to Cyber Security</strong><br><sub>Infosys Springboard</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/cyber.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Foundations of Cybersecurity</strong><br><sub>Google · Coursera</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/google.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center"><strong>AI Fundamentals: Foundations for Understanding AI</strong><br><sub>IBM SkillsBuild</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/ibmai.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Connecting to a MongoDB Database</strong><br><sub>MongoDB</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/mongo.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Introduction to Natural Language Processing</strong><br><sub>Infosys Springboard</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/nlp.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center"><strong>Cyber Job Simulation</strong><br><sub>Deloitte · Forage</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/deloitte.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Cybersecurity Job Simulation</strong><br><sub>Mastercard · Forage</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/mastercard.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate</strong><br><sub>Oracle University · Expired May 22, 2026</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/oracle.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-</tr>
-</table>
-
-
----
-
 ## Coding Profiles
 
 
 
 <div align="center"><a href="https://github.com/PRABAGAR-rgb"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a> <a href="https://leetcode.com/u/wnQ1hCRvaB/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=leetcode&logoColor=43ed67"></a> <a href="https://www.freecodecamp.org/Prabagar-FreeCodeCmap"><img alt="freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=freecodecamp&logoColor=43ed67"></a> <a href="https://www.sololearn.com/en/profile/37958039"><img alt="SoloLearn" src="https://img.shields.io/badge/SoloLearn-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=sololearn&logoColor=43ed67"></a> <a href="https://www.hackerrank.com/profile/prabha2004prabha"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=hackerrank&logoColor=43ed67"></a></div>
-
-
-### Coding Certifications
-
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center"><strong>React (Basic)</strong><br><sub>HackerRank</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/react.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>JavaScript (Basic)</strong><br><sub>HackerRank</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/jsbasic.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Foundational C# with Microsoft</strong><br><sub>freeCodeCamp</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/csharp.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center"><strong>JavaScript Intermediate</strong><br><sub>SoloLearn</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/jsinter.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>C Intermediate</strong><br><sub>SoloLearn</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/cinter.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-<td width="33%" valign="top" align="center"><strong>Introduction to HTML</strong><br><sub>SoloLearn</sub><br><br><a href="https://prabagar-portfolio-v1.vercel.app/certificates/htmlintro.png"><img alt="View certificate" src="https://img.shields.io/badge/View%20certificate-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a></td>
-</tr>
-</table>
-
 
 ---
 
