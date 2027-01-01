@@ -171,6 +171,19 @@ The languages, frameworks and developer tools I use to build reliable applicatio
 
 ---
 
+📊 GitHub Analytics
+<div align="center">  <a href="https://github.com/PRABAGAR-rgb"><img src="https://github-readme-stats.vercel.app/api?username=PRABAGAR-rgb&amp;bg_color=070b09&amp;title_color=43ed67&amp;text_color=edf4f0&amp;icon_color=43ed67&amp;border_color=1c3c26&amp;border_radius=8&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=default&amp;ring_color=43ed67&amp;card_width=495&amp;custom_title=My+GitHub+Statistics&amp;number_format=long" alt="Prabagar C GitHub statistics and rank" width="48%"></a>
+<a href="https://github.com/PRABAGAR-rgb"><img src="https://streak-stats.demolab.com/?user=PRABAGAR-rgb&amp;theme=dark&amp;background=070b09&amp;border=1c3c26&amp;stroke=1c3c26&amp;ring=43ed67&amp;fire=43ed67&amp;currStreakNum=43ed67&amp;sideNums=43ed67&amp;currStreakLabel=edf4f0&amp;sideLabels=edf4f0&amp;dates=a2aaa5&amp;border_radius=8&amp;card_width=495&amp;card_height=195&amp;timezone=Asia%2FKolkata" alt="GitHub contributions, current streak and longest streak" width="48%"></a>
+</div><div align="center">
+  <a href="https://github.com/PRABAGAR-rgb"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRABAGAR-rgb&amp;bg_color=070b09&amp;title_color=43ed67&amp;text_color=edf4f0&amp;icon_color=43ed67&amp;border_color=1c3c26&amp;border_radius=8&amp;layout=compact&amp;langs_count=5&amp;card_width=495&amp;custom_title=My+Programming+Languages" alt="Most-used programming languages in public repositories" width="56%"></a>
+</div><div align="center">
+  <a href="https://github.com/PRABAGAR-rgb"><img src="https://ghchart.xqsit94.in/dark:43ed67/PRABAGAR-rgb" alt="GitHub contribution calendar for the past year" width="98%"></a>
+</div><!-- Card services:
+https://github.com/anuraghazra/github-readme-stats
+https://github.com/DenverCoder1/github-readme-streak-stats
+https://github.com/xqsit94/ghchart
+-->
+
 ## Let's Connect
 
 
