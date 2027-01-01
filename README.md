@@ -10,8 +10,6 @@
 
 <p><a href="https://prabagar-portfolio-v1.vercel.app/"><img alt="Interactive Portfolio" src="https://img.shields.io/badge/Interactive%20Portfolio-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a> <a href="https://prabagar-portfolio-v1.vercel.app/resume/Prabagar-C-Resume.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a> <a href="https://github.com/PRABAGAR-rgb"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-111b15?style=flat-square&labelColor=0b130e&color=111b15&logo=github&logoColor=43ed67"></a> <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111b15?style=flat-square&labelColor=0b130e&color=111b15"></a> <a href="mailto:prabagarc.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-111b15?style=flat-square&labelColor=0b130e&color=111b15&logo=gmail&logoColor=43ed67"></a></p>
 
-<p><a href="#about-me">About</a> · <a href="#technical-skills">Skills</a> · <a href="#coding-profiles">Profiles</a> · <a href="#lets-connect">Contact</a></p>
-
 </div>
 
 
@@ -33,9 +31,6 @@
 <td width="36%" align="center" valign="top"><a href="https://prabagar-portfolio-v1.vercel.app/"><img src="https://prabagar-portfolio-v1.vercel.app/images/portrait.webp" alt="Prabagar C" width="300"></a><br><sub>Click to explore the interactive portrait</sub></td>
 </tr>
 </table>
-
-**Focus:** Full-stack web development · **Languages:** Tamil & English · **Location:** Kallakurichi, Tamil Nadu
-
 
 ---
 
@@ -87,10 +82,16 @@ https://github.com/2016rshah/githubchart-api
 
 
 <div align="center">
+
+<p>
+  <a href="mailto:prabagarc.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1c3c26?style=flat-square&amp;labelColor=0b130e&amp;color=1c3c26&amp;logo=gmail&amp;logoColor=43ed67"></a>
+  <a href="https://wa.me/918489855121"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-1c3c26?style=flat-square&amp;labelColor=0b130e&amp;color=1c3c26&amp;logo=whatsapp&amp;logoColor=43ed67"></a>
+  <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1c3c26?style=flat-square&amp;labelColor=0b130e&amp;color=1c3c26"></a>
+  <a href="https://github.com/PRABAGAR-rgb"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1c3c26?style=flat-square&amp;labelColor=0b130e&amp;color=1c3c26&amp;logo=github&amp;logoColor=43ed67"></a>
+  <a href="https://prabagar-portfolio-v1.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1c3c26?style=flat-square&amp;labelColor=0b130e&amp;color=1c3c26&amp;logo=vercel&amp;logoColor=43ed67"></a>
+</p>
 <h3>Technology is the art of turning imagination into reality.</h3>
-<p>Open to entry-level software development opportunities and creative collaborations. Let's build something meaningful together.</p>
-<p><a href="mailto:prabagarc.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=gmail&logoColor=43ed67"></a> <a href="https://wa.me/918489855121"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=whatsapp&logoColor=43ed67"></a> <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26"></a> <a href="https://github.com/PRABAGAR-rgb"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1c3c26?style=flat-square&labelColor=0b130e&color=1c3c26&logo=github&logoColor=43ed67"></a></p>
-<p><a href="mailto:prabagarc.dev@gmail.com">prabagarc.dev@gmail.com</a> · Kallakurichi, Tamil Nadu</p>
+
 <p><a href="https://prabagar-portfolio-v1.vercel.app/">Open the full animated portfolio — interactive portrait, recruiter view, Siri and certificate viewer</a></p>
 <p><sub>© 2026 Prabagar C</sub></p>
 </div>
