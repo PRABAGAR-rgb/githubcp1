@@ -13,6 +13,17 @@
 </div>
 
 
+
+<td width="36%" align="center" valign="top">
+  <a href="https://prabagar-portfolio-v1.vercel.app/">
+    <img src="./images/portrait-animation.gif"
+         alt="Prabagar C - Interactive Portrait"
+         width="300">
+  </a>
+  <br>
+  <sub>Click to explore the interactive portrait</sub>
+</td>
+
 ---
 
 ## About Me
